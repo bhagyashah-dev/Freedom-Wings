@@ -52,6 +52,7 @@ https://freedomwingsfounda.wixsite.com/freedomwings
 
 * Wix Website Builder (No-Code)
 * Canva (for graphics, if applicable)
+* Razorpay Payment Portal (for donations)
 
 ---
 
