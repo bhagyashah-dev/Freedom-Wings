@@ -14,6 +14,20 @@ Although this project was built before I started learning web development, it in
 
 ---
 
+## Live Website
+
+🌐 **Visit the website:**
+https://freedomwingsfounda.wixsite.com/freedomwings
+
+---
+
+## Presentation
+
+📑 **View the presentation:**
+[Freedom Wings Foundation Presentation](https://gamma.app/docs/Freedom-Wings-Foundation--p1g7ozq55bkzbuw?mode=doc)
+
+---
+
 ## Project Objective
 
 * Raise awareness about domestic violence.
@@ -41,33 +55,15 @@ Although this project was built before I started learning web development, it in
 
 ---
 
-## Live Website
-
-🌐 **Visit the website:**
-https://freedomwingsfounda.wixsite.com/freedomwings
-
----
-
-## Presentation
-
-📑 **View the presentation:**
-[Freedom Wings Foundation Presentation](https://gamma.app/docs/Freedom-Wings-Foundation--p1g7ozq55bkzbuw?mode=doc)
-
----
-
 ## Screenshots
 
 <p align="center">
-  <img src="assets/homepage.png" width="250" alt="Homepage"/>
-  <img src="assets/about-us.png" width="250" alt="About Us"/>
-  <img src="assets/warning-signs.png" width="250" alt="Warning Signs"/>
-  <img src="assets/support-resources.png" width="250" alt="Support Resources"/>
-</p>
-
-<p align="center">
-  <img src="assets/emergency-contacts.png" width="250" alt="Emergency Contacts"/>
-  <img src="assets/gallery.png" width="250" alt="Gallery"/>
-  <img src="assets/contact-us.png" width="250" alt="Contact Us"/>
+  <img src="assets/freedomWings-page (1).png" width="250" alt="Freedom Wings Screenshot 1"/>
+  <img src="assets/freedomWings-page (2).png" width="250" alt="Freedom Wings Screenshot 2"/>
+  <img src="assets/freedomWings-page (3).png" width="250" alt="Freedom Wings Screenshot 3"/>
+  <img src="assets/freedomWings-page (4).png" width="250" alt="Freedom Wings Screenshot 4"/>
+  <img src="assets/freedomWings-page (5).png" width="250" alt="Freedom Wings Screenshot 5"/>
+  <img src="assets/freedomWings-page (6).png" width="250" alt="Freedom Wings Screenshot 6"/>
 </p>
 
 ---
